@@ -1,7 +1,7 @@
-package com.theCuriousCoder.interview_practice_service.controller;
+package com.sanchitp.dev.Pagination_Sorting_Filtering.controller;
 
-import com.theCuriousCoder.interview_practice_service.model.Employee;
-import com.theCuriousCoder.interview_practice_service.services.EmployeeService;
+import com.sanchitp.dev.Pagination_Sorting_Filtering.model.Employee;
+import com.sanchitp.dev.Pagination_Sorting_Filtering.services.EmployeeService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Sort;
@@ -10,7 +10,6 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import javax.xml.crypto.Data;
 import java.util.Date;
 import java.util.List;
 

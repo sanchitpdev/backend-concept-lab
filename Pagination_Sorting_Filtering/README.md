@@ -28,7 +28,7 @@ This project is part of my backend learning journey where I focus on implementin
 ---
 
 ## 🏗️ Project Structure
-
+```
 src/
  └── main/
      └── java/com/theCuriousCoder/interview_practice_service/
@@ -38,7 +38,7 @@ src/
          ├── model/             # Entity classes
          ├── specification/     # Dynamic filtering logic
          └── InterviewPracticeServiceApplication.java
-
+```
 ---
 
 ## ⚙️ Tech Stack

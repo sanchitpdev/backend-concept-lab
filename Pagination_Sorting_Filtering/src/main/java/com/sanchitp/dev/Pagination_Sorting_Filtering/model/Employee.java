@@ -1,4 +1,4 @@
-package com.theCuriousCoder.interview_practice_service.model;
+package com.sanchitp.dev.Pagination_Sorting_Filtering.model;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

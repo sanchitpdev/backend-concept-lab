@@ -1,6 +1,6 @@
-package com.theCuriousCoder.interview_practice_service.repository;
+package com.sanchitp.dev.Pagination_Sorting_Filtering.repository;
 
-import com.theCuriousCoder.interview_practice_service.model.Employee;
+import com.sanchitp.dev.Pagination_Sorting_Filtering.model.Employee;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;

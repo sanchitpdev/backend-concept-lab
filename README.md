@@ -21,13 +21,13 @@ Each module in this repository is:
 ---
 
 ## 📂 Repository Structure
-
+```
 backend-concept-lab/
  ├── <concept-1>/
  ├── <concept-2>/
  ├── <concept-3>/
  └── README.md
-
+```
 ---
 
 ## 🚀 How to Use This Repository

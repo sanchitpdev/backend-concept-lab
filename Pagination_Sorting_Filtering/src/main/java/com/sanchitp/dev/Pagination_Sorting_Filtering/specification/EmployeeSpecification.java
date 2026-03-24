@@ -1,6 +1,6 @@
-package com.theCuriousCoder.interview_practice_service.specification;
+package com.sanchitp.dev.Pagination_Sorting_Filtering.specification;
 
-import com.theCuriousCoder.interview_practice_service.model.Employee;
+import com.sanchitp.dev.Pagination_Sorting_Filtering.model.Employee;
 import jakarta.persistence.criteria.CriteriaBuilder;
 import jakarta.persistence.criteria.CriteriaQuery;
 import jakarta.persistence.criteria.Predicate;
@@ -11,8 +11,6 @@ import org.springframework.lang.Nullable;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
-
-import static org.springframework.data.jpa.domain.AbstractPersistable_.id;
 
 public class EmployeeSpecification {
 

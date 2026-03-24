@@ -1,8 +1,8 @@
-package com.theCuriousCoder.interview_practice_service.services;
+package com.sanchitp.dev.Pagination_Sorting_Filtering.services;
 
-import com.theCuriousCoder.interview_practice_service.model.Employee;
-import com.theCuriousCoder.interview_practice_service.repository.EmployeeRepository;
-import com.theCuriousCoder.interview_practice_service.specification.EmployeeSpecification;
+import com.sanchitp.dev.Pagination_Sorting_Filtering.model.Employee;
+import com.sanchitp.dev.Pagination_Sorting_Filtering.repository.EmployeeRepository;
+import com.sanchitp.dev.Pagination_Sorting_Filtering.specification.EmployeeSpecification;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.domain.Specification;

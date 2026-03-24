@@ -1,4 +1,4 @@
-package com.theCuriousCoder.interview_practice_service;
+package com.sanchitp.dev.Pagination_Sorting_Filtering;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
